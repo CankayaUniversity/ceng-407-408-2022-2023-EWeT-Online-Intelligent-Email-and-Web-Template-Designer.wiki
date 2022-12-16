@@ -96,5 +96,11 @@ Testing: Ability to test email templates for accuracy and compatibility across m
 # 4. Conclusion
 This study aims to create a template for the mail platform. This is to ensure that creating templates is easy and convenient. Thanks to its easy interface, even those who do not know the software will be able to create templates easily.
 
+# 5. References
+https://www.cuit.columbia.edu/sites/default/files/content/Web%20Application%20Security%20Standards%20and%20Practices.pdf
+
+https://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SRS-ieee-830-1998.pdf
+
+
 
 
