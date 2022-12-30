@@ -174,6 +174,9 @@ other important information.
 
 ● The footer should also include a link to the company’s social media
 profiles and a link to the company’s blog.
+![image](https://user-images.githubusercontent.com/116385624/210111423-6b92165c-f5ff-4a66-9bef-3e41c9950429.png)
+
+(Figure 3 - Use Case Diagram)
 
 ## # 4.2 Interfaces between the components
 Interface 1: The Project Management System (PMS) will be used to manage
@@ -241,27 +244,25 @@ able to load a saved newsletter by selecting it from a list of saved newsletters
 ## 5.2 Mockups or sketches of the user interface
 ![image](https://user-images.githubusercontent.com/116385624/210111305-fdb512fd-e7ab-4001-8387-6107a73fd20d.png)
 
-(Figure 3 - Sample Sign up Page)
+(Figure 4 - Sample Sign up Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111322-5145f8d3-f2b1-4c9b-9691-1a7ea2306ec6.png)
 
-(Figure 4 - Sample Sign in Page)
+(Figure 5 - Sample Sign in Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111367-ff2e28db-1325-4f99-80d9-0eade28fc8c8.png)
 
-(Figure 5 - Sample Drag & Drop Basic Page)
+(Figure 6 - Sample Drag & Drop Basic Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111390-00d083dd-4075-49cb-8ae3-f1ceeccfac3d.png)
 
-(Figure 6 - Sample Drag & Drop Structre Page)
+(Figure 7 - Sample Drag & Drop Structre Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111414-10471d71-1a9b-4c9a-a6c7-10871ea0d800.png)
 
-(Figure 7 - Sample Drag & Drop Settings Page)
+(Figure 8 - Sample Drag & Drop Settings Page)
 
-![image](https://user-images.githubusercontent.com/116385624/210111423-6b92165c-f5ff-4a66-9bef-3e41c9950429.png)
 
-(Figure 8 - Use Case Diagram)
 
 # 6. Implementation
 
