@@ -430,6 +430,85 @@ Figure 20 - the difference between the two testing approaches)
 
 ## 7.3 Test plan and test cases
 
+### 1. Objective:
+
+The objective of this test plan is to evaluate the functionality of the email template project.
+
+### 2. Scope:
+ 
+This test plan will cover the functional and non-functional aspects of the email template project.
+
+### 3. Assumptions:
+
+It is assumed that the project is developed in accordance with the requirements and specifications.
+
+### 4. Test Environment:
+
+The test environment will include the following:
+
+• Operating System: Windows 10 
+
+• Browser: Chrome 
+
+• Database: MySQL 
+
+• Programming Language: HTML, CSS, JavaScript
+
+### 5. Test Strategy:
+
+The test strategy will include the following:
+
+• Functional Testing: This will include testing the functionality of the project.
+
+• System Testing: This will include testing the performance and scalability of the project.
+
+• User Acceptance Testing: This will include testing the user experience of the project.
+
+• Regression Testing: This will include testing the changes made to the project.
+
+### Test Cases
+
+### 1. Functionality Testing:
+
+• Verify that the email template is able to send and receive emails.
+
+• Verify that the email template is able to create and edit emails.
+
+• Verify that the email template is able to manage contacts.
+
+• Verify that the email template is able to create and manage folders.
+
+### 2. System Testing:
+
+• Verify that the email template is able to handle large volumes of emails.
+
+• Verify that the email template is able to handle multiple users and accounts.
+
+• Verify that the email template is able to handle large attachments.
+
+• Verify that the email template is able to handle multiple languages.
+
+### 3. User Acceptance Testing:
+
+• Verify that the user interface is easy to use and intuitive.
+
+• Verify that the user is able to navigate the email template easily.
+
+• Verify that the user is able to customize the email template according to their needs.
+
+• Verify that the user is able to search for emails quickly and easily.
+
+### 4. Regression Testing:
+
+• Verify that the changes made to the email template are functioning as expected.
+
+• Verify that the changes made to the email template do not affect the existing functionality.
+
+• Verify that the changes made to the email template do not cause any errors or glitches.
+
+• Verify that the changes made to the email template do not impact the performance of the project.
+
+
 # 8. Maintenance
 
 ## 8.1 Description of the plan for maintaining and updating the software
@@ -455,6 +534,8 @@ recording and prioritizing errors.
 # 9. Conclusion
 
 ## 9.1 Summary of the design
+
+The project's aim is to create an email template that is easy to customize and use for a variety of purposes. The template will include an attractive design, a logical layout, and a clear structure. It will also be device-responsive and accessible, allowing it to be used on both desktop and mobile devices. The template will include features such as a customizable header, footer, and body; a variety of fonts and colors; and a content management system. The end goal is to create an email template that is easy to customize, use, and maintain, while also being visually appealing and effective.
 
 ## 9.2 Open issues and future work
 
