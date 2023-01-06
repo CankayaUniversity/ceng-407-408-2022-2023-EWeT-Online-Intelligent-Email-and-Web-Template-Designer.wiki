@@ -126,7 +126,8 @@ we should somehow notify the users without letting them redirect any of the http
 protocol error pages.
 
 ## 3.3 Diagrams or sketches of the architecture
-![image](https://user-images.githubusercontent.com/116385624/210111224-96327544-fee9-42fb-9b6b-b2c8dd2b007f.png)
+![image](https://user-images.githubusercontent.com/116385624/211025001-765827cc-67c5-4e28-9cf6-504c0ed55e66.png)
+
 
 (Figure 2 - Architecture Diagram)
 
