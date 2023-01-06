@@ -539,6 +539,22 @@ The project's aim is to create an email template that is easy to customize and u
 
 ## 9.2 Open issues and future work
 
+### Open Issues:
+
+1. Improving the design of the email template to make it more visually appealing.
+
+2. Optimizing the code to make sure the email template is responsive across different devices.
+
+3. Adding more features to the email template, such as social media icons, clickable links, images, etc.
+
+### Future Work:
+
+1. Integrating the email template with an email marketing platform to allow users to easily send out emails.
+
+2. Creating additional templates to cater to different audiences.
+
+3. Developing a feature that would allow users to customize the template with their own colors, fonts, and images.
+
 
 
 
