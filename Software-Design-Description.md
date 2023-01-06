@@ -179,6 +179,72 @@ profiles and a link to the company’s blog.
 
 (Figure 3 - Use Case Diagram)
 
+### Use Case of  Sign Up 
+![image](https://user-images.githubusercontent.com/116385624/211050174-538cd949-0537-4f78-9d2c-2065000f6ad6.png)
+
+(Figure 4 - Use Case Diagram of Sign Up)
+
+### Use Case of  Login
+
+![image](https://user-images.githubusercontent.com/116385624/211050280-b19f1042-4202-4b64-8b0d-5a70ee76fbf4.png)
+
+(Figure 5 - Use Case Diagram of Login)
+
+### Use Case of Forget Password
+
+![image](https://user-images.githubusercontent.com/116385624/211050499-0613594c-98ac-49e5-b6d9-fb0e8dfd49b8.png)
+
+(Figure 6 - Use Case Diagram of Forget Password)
+
+### Use Case of Send Authentication Code
+
+![image](https://user-images.githubusercontent.com/116385624/211050707-c1a022df-6729-4f65-89bc-404b30928ff4.png)
+
+(Figure 7 - Use Case Diagram of Send Authentication Code)
+
+### Use Case of Save Template
+
+![image](https://user-images.githubusercontent.com/116385624/211050832-18f0b0be-1d61-4c1d-bbb3-49ee9edc2b31.png)
+
+(Figure 8 - Use Case Diagram of Save Template)
+
+### Use Case of Drag & Drop
+
+![image](https://user-images.githubusercontent.com/116385624/211051175-a809500d-a972-46dd-9483-bddfa30118fb.png)
+
+(Figure 9 - Use Case Diagram of Drag & Drop)
+
+### Use Case of Edit Existing Template
+
+![image](https://user-images.githubusercontent.com/116385624/211051288-26ef8147-3029-4913-848c-383203481131.png)
+
+(Figure 10 - Use Case Diagram of Edit Existing Template)
+
+### Use Case of Send E-mail
+
+![image](https://user-images.githubusercontent.com/116385624/211051380-8fc8c3c1-13ef-41c6-93fb-7b8fba45ac7d.png)
+
+(Figure 11 - Use Case Diagram of Send E-mail)
+
+### Use Case of Create Template
+
+![image](https://user-images.githubusercontent.com/116385624/211051476-f0be6802-51b1-4ab2-84e0-4fc8ee610f2a.png)
+
+(Figure 12 - Use Case Diagram of Create Template)
+
+### Use Case of View Template
+
+![image](https://user-images.githubusercontent.com/116385624/211051577-85f21378-bd94-45b3-b6a1-b6f0b8cd1dc7.png)
+
+(Figure 13 - Use Case Diagram of View Template)
+
+### Use Case of Select Template
+
+![image](https://user-images.githubusercontent.com/116385624/211051644-b3bce1cd-7543-4ffa-83bb-9d164acf90d7.png)
+
+(Figure 14 - Use Case Diagram of Select Template)
+
+
 ## # 4.2 Interfaces between the components
 Interface 1: The Project Management System (PMS) will be used to manage
 the entire Email Template project. The PMS should have features to track the
@@ -245,23 +311,23 @@ able to load a saved newsletter by selecting it from a list of saved newsletters
 ## 5.2 Mockups or sketches of the user interface
 ![image](https://user-images.githubusercontent.com/116385624/210111305-fdb512fd-e7ab-4001-8387-6107a73fd20d.png)
 
-(Figure 4 - Sample Sign up Page)
+(Figure 15 - Sample Sign up Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111322-5145f8d3-f2b1-4c9b-9691-1a7ea2306ec6.png)
 
-(Figure 5 - Sample Sign in Page)
+(Figure 16 - Sample Sign in Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111367-ff2e28db-1325-4f99-80d9-0eade28fc8c8.png)
 
-(Figure 6 - Sample Drag & Drop Basic Page)
+(Figure 17 - Sample Drag & Drop Basic Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111390-00d083dd-4075-49cb-8ae3-f1ceeccfac3d.png)
 
-(Figure 7 - Sample Drag & Drop Structre Page)
+(Figure 18 - Sample Drag & Drop Structre Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111414-10471d71-1a9b-4c9a-a6c7-10871ea0d800.png)
 
-(Figure 8 - Sample Drag & Drop Settings Page)
+(Figure 19 - Sample Drag & Drop Settings Page)
 
 
 
@@ -356,11 +422,11 @@ instance, enabling inspection and confirmation of the internal state of the comp
 
 ![image](https://user-images.githubusercontent.com/116385624/210111495-36a2342f-a422-4978-a1ac-a53936d24574.png)
 
-Figure 9 - the difference between the two testing approaches)
+Figure 20 - the difference between the two testing approaches)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111523-9398db0d-4f65-4910-bf17-b03ed301daae.png)
 
-(Figure 10 - Choose the most appropriate test approach)
+(Figure 21 - Choose the most appropriate test approach)
 
 ## 7.3 Test plan and test cases
 
