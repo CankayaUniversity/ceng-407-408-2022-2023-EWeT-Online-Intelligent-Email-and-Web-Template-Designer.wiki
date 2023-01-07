@@ -7,6 +7,7 @@
 * [Abdulkadir ŞAHİN](https://github.com/kadirs43)
 * [Fırat OYBAK](https://github.com/firatoybak)
 * [Sarhad MUSTAFA](https://github.com/sarhadmustafa)
+
 ## Documents
 * [Project Web Page](https://ewet.online/)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-EWeT-Online-Intelligent-Email-and-Web-Template-Designer/wiki/Literature-Review)
