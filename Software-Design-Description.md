@@ -244,6 +244,18 @@ profiles and a link to the company’s blog.
 
 (Figure 14 - Use Case Diagram of Select Template)
 
+### Activity Diagram of Before Login
+
+![activity diagram önce](https://user-images.githubusercontent.com/116385624/211603218-d9ba0454-51fa-4bd8-83f6-99634e0597ab.jpeg)
+
+(Figure 15 - Activity Diagram of Before Login)
+
+### Activity Diagram of AfterLogin
+
+![activity diagram sonra](https://user-images.githubusercontent.com/116385624/211603674-62983f0c-37c7-4785-94e6-982ffe267fe8.jpeg)
+
+(Figure 16 - Activity Diagram of AfterLogin)
+
 
 ## # 4.2 Interfaces between the components
 Interface 1: The Project Management System (PMS) will be used to manage
@@ -311,23 +323,23 @@ able to load a saved newsletter by selecting it from a list of saved newsletters
 ## 5.2 Mockups or sketches of the user interface
 ![image](https://user-images.githubusercontent.com/116385624/210111305-fdb512fd-e7ab-4001-8387-6107a73fd20d.png)
 
-(Figure 15 - Sample Sign up Page)
+(Figure 17 - Sample Sign up Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111322-5145f8d3-f2b1-4c9b-9691-1a7ea2306ec6.png)
 
-(Figure 16 - Sample Sign in Page)
+(Figure 18 - Sample Sign in Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111367-ff2e28db-1325-4f99-80d9-0eade28fc8c8.png)
 
-(Figure 17 - Sample Drag & Drop Basic Page)
+(Figure 19 - Sample Drag & Drop Basic Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111390-00d083dd-4075-49cb-8ae3-f1ceeccfac3d.png)
 
-(Figure 18 - Sample Drag & Drop Structre Page)
+(Figure 20 - Sample Drag & Drop Structre Page)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111414-10471d71-1a9b-4c9a-a6c7-10871ea0d800.png)
 
-(Figure 19 - Sample Drag & Drop Settings Page)
+(Figure 21 - Sample Drag & Drop Settings Page)
 
 
 
@@ -422,11 +434,11 @@ instance, enabling inspection and confirmation of the internal state of the comp
 
 ![image](https://user-images.githubusercontent.com/116385624/210111495-36a2342f-a422-4978-a1ac-a53936d24574.png)
 
-Figure 20 - the difference between the two testing approaches)
+Figure 22 - the difference between the two testing approaches)
 
 ![image](https://user-images.githubusercontent.com/116385624/210111523-9398db0d-4f65-4910-bf17-b03ed301daae.png)
 
-(Figure 21 - Choose the most appropriate test approach)
+(Figure 23 - Choose the most appropriate test approach)
 
 ## 7.3 Test plan and test cases
 
