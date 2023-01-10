@@ -73,10 +73,15 @@ JSON templates made expressly for the Editor can be loaded in the Editor. Work
 within the Topol app is possible with the PRO version. Topol hosts the PRO version
 on their servers. Because Topol PRO uses the Topol Plugin within the app, it offers
 the same capabilities plus a few more. These Topol PRO features:
+
 ● Develop email template
+
 ● Email templates for export
+
 ● Collaborate with team members
+
 ● Synchronize with other service providers like Mailchimp, Sendinblue, and
+
 Ecomail (only in Topol PRO)
 ## 4.2 Jotform
 Jotform is a fully functional online form builder that makes it simple to design effective
@@ -117,10 +122,17 @@ Recommendation Systems, and Related/Similar Applications. According to this
 research, we have many related studies and technologies that will help and guide us
 during the project implementation.
 ## 6. References
+
 *  https://www.netsolutions.com/insights/top-web-development-frameworks/ [1]
+
 *  https://www.techtarget.com/searchcontentmanagement/definition/web-development-framework-WDF [2]
+
 *  https://link.springer.com/chapter/10.1007/978-3-642-15766-0_25 [3]
+
 *  https://topolo.io/ [4]
+
 *  https://www.jotform.com/ [5]
+
 *  https://froala.com/wysiwyg-editor/ [6]
+
 *  https://www.wix.com/ [7]
