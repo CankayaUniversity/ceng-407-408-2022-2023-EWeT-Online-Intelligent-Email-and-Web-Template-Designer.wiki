@@ -1,3 +1,6 @@
+
+[EWet Project - SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-EWeT-Online-Intelligent-Email-and-Web-Template-Designer/files/10384642/EWet.Project.-.SDD.pdf)
+
 # 1. Introduction
 
 ## 1.1 Purpose of the document
