@@ -640,7 +640,7 @@ href="file:///C:/Users/sarhad/AppData/Local/Temp/msohtmlclip1/01/clip_colorschem
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
