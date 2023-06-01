@@ -705,7 +705,7 @@ href="file:///C:/Users/sarhad/AppData/Local/Temp/msohtmlclip1/01/clip_colorschem
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
