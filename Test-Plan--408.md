@@ -62,8 +62,8 @@ Test Case Success Rate: At least 95% of the test cases must pass. This standard 
 
 Priority Test Cases: All high and medium priority test cases must pass. This condition underscores the importance of the system's most crucial and impactful elements being free from defects and performing as expected.
 # 5.References
-IEEE Standard for Software Test Documentation (IEEE Std 829-2008)
-ISO/IEC/IEEE International Standard - Systems and software engineering -- Life cycle processes -- Testing (ISO/IEC/IEEE 29119)
-Software Engineering Body of Knowledge (SWEBOK)
-Agile Testing: A Practical Guide for Testers and Agile Teams by Lisa Crispin and Janet Gregory
-Lessons Learned in Software Testing: A Context-Driven Approach by Cem Kaner, James Bach, and Bret Pettichord
+### IEEE Standard for Software Test Documentation (IEEE Std 829-2008)
+### ISO/IEC/IEEE International Standard - Systems and software engineering -- Life cycle processes -- Testing (ISO/IEC/IEEE 29119)
+### Software Engineering Body of Knowledge (SWEBOK)
+### Agile Testing: A Practical Guide for Testers and Agile Teams by Lisa Crispin and Janet Gregory
+### Lessons Learned in Software Testing: A Context-Driven Approach by Cem Kaner, James Bach, and Bret Pettichord
