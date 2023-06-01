@@ -731,7 +731,7 @@ div.WordSection1
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:Arial;
 	mso-bidi-theme-font:minor-bidi;}
-</style>
+
 <![endif]-->
 </head>
 
