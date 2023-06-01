@@ -16,18 +16,32 @@ Providing built-in analytics tools to track the performance of email campaigns a
 
 # 2.FEATURES TO BE TESTED
 The essential features to be tested in this project include responsiveness across devices and email clients, personalization elements, subject lines, layout and design, image rendering, pre-header text, unsubscribe mechanisms, link functionality, load time, accessibility, dynamic content, inbox placement, A/B testing, and analytics. By thoroughly testing and optimizing these elements, a more engaging, accessible, and effective email experience can be achieved, leading to improved open rates, user engagement, and conversions.
-## 2.1Graphical User Interface (GUI )
-A Graphical User Interface (GUI) of the project provides an intuitive way for users to design and customize email templates. It includes a navigation menu for easy access to various sections, a template selection area with pre-built templates and filters, and an email template editor with drag-and-drop functionality for adding and arranging elements. The GUI also offers a settings panel to adjust general and advanced settings, as well as accessibility options. Users can save and export their templates for use in email campaigns. The interface ensures a user-friendly experience for creating visually appealing and responsive emails.
-## 2.2Training Mode
-Test the functionality of the training mode, including the guided design process.
-Validate the effectiveness of the AI-driven design suggestions.
-Verify the saving and loading of design templates and their components.
-Check the integration of training mode with the EWeT's GUI.
-## 2.3Battlefield Mode
-Test the functionality of the battlefield mode, including the real-time collaboration features.
-Validate the version control and conflict resolution mechanisms.
-Verify the integration of third-party tools and services for enhancing collaboration.
-Check the performance of the application under heavy load and high concurrency.
+## 2.1 Template Design Functionality 
+This is the core function of the application and includes the ability to create, edit, and delete templates. This includes various customization options such as the choice of colors, fonts, images, and layout options.
+
+## 2.2 User Interface (UI)
+The overall usability and intuitiveness of the UI will be tested. This will include testing navigation, accessibility, and responsiveness across different devices and screen sizes.
+
+## 2.3 User Account Management
+This feature will encompass all aspects of account creation, account activation, login functionality, password reset, and account deletion.
+
+## 2.4 Email Integration
+The ability of the system to effectively integrate with email systems will be tested. This includes the ability to send templates via email, save templates to drafts, and preview emails before sending.
+
+## 2.5 Template Preview
+The functionality that allows users to preview their templates before finalizing or sending. This includes different preview modes for different devices (desktop, mobile, etc.).
+
+## 2.6 Template Library
+The system's ability to effectively store and retrieve previously created templates from a user's personal library.
+
+## 2.7 Data Security 
+Testing will be performed to ensure that user data is securely handled and stored.
+
+## 2.8 Compatibility
+The ability of the system to function correctly across different browsers, operating systems, and devices will be evaluated.
+
+Each of these features will be evaluated separately to ensure they function as expected, provide a smooth user experience, and interact appropriately with other components of the system.
+
 # 3.Features Not To Be Tested
 The following features are outside the scope of the testing phase for the "Online Intelligent Email and Web Template Designer" project:
 
