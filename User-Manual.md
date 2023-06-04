@@ -1,9 +1,9 @@
 # Home Page
-When a user first visits the project, this is the page they will view. It often gives a description of the project's goals, objectives, and features and frequently includes call-to-action buttons like "Sign Up" or "Login." The home page for this project highlights some of the email and online templates that users can generate, and describe how the intelligent design elements function.
+When a user first visits the project, this is the page they will view. It gives a description of the project's goals, objectives, and features and frequently includes call-to-action buttons like "Sign Up" or "Login." The home page for this project highlights some of the email and online templates that users can generate, and describe how the intelligent design elements function.
 
 ![homePage](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-EWeT-Online-Intelligent-Email-and-Web-Template-Designer/assets/105982550/bb924264-6c3f-4457-a9cf-e2bd5da7985f)
 # Sign Up Page
-On this page, potential users can register for an account and begin using the project. Usually, they would be asked for details like their name, email address, and password.
+On this page, potential users can register for an account and begin using the project. They would be asked for details like their name, email address, and password.
 
 ![signupPage](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-EWeT-Online-Intelligent-Email-and-Web-Template-Designer/assets/105982550/e6f4ee53-4e2d-48ab-988a-22149a173c02)
 # Login Page
