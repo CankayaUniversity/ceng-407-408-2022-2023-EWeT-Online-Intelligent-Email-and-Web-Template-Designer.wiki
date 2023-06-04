@@ -11,7 +11,7 @@ Returning users must input their login information (usually their email address 
 
 ![loginPage](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-EWeT-Online-Intelligent-Email-and-Web-Template-Designer/assets/105982550/0d79b918-d33f-4376-8dd7-da99744a6bdf)
 # Editor Page
-EditorPage: This is the project's main feature. Users would be led to this page to create their email and website templates after logging in. Users are able to build their templates using a range of tools, including drag-and-drop components, color pickers, text editors, and picture uploaders.
+This is the project's main feature. Users would be led to this page to create their email and website templates after logging in. Users are able to build their templates using a range of tools, including drag-and-drop components, color pickers, text editors, and picture uploaders.
 
 ![editorPage](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-EWeT-Online-Intelligent-Email-and-Web-Template-Designer/assets/105982550/11d5281f-154b-4be6-a1e6-34aec569fa8a)
 
