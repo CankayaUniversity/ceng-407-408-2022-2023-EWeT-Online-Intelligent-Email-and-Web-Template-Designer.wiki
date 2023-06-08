@@ -21,5 +21,7 @@
 
 * [Project Test Plan 408](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-EWeT-Online-Intelligent-Email-and-Web-Template-Designer/wiki/Test-Plan--408)
 
+* [User Manuel](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-EWeT-Online-Intelligent-Email-and-Web-Template-Designer/wiki/User-Manual)
+
 * [Ewet Project Report 408](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-EWeT-Online-Intelligent-Email-and-Web-Template-Designer/wiki/Ewet-Project-Report-408)
 
